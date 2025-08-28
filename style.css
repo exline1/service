@@ -1,0 +1,55 @@
+h1 {
+    font-size: 30px;
+    text-align: center;
+}
+
+p {
+    font-size: 13px;
+    text-align: center;
+}
+
+.btn1 {
+    margin-right: 30px;
+}
+
+.custom-card {
+    width: 125px;
+    height: 125px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    border-radius: 5px;
+    text-align: center;
+    justify-content: space-between;
+}
+
+.custom-card h5 {
+    font-size: 18px;
+    margin: 0;
+    color: #333;
+}
+
+.custom-card i {
+    font-size: 36px;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.custom-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* navbar */
+.navbar li {
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    border-radius: 50px;
+    gap: 100px;
+}
+
+.navbar li:hover {
+    border-radius: 50px;
+    background-color: rgba(59, 59, 104, 0.712);
+    transform: translateY(-8px) scale(1.03);
+    cursor: pointer;
+    box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+    transition: all 0.3 ease;
+}
